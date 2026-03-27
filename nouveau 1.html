@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Page surprise</title>
+<style>
+    body {
+        margin: 0;
+        background: black;
+        color: white;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        overflow: hidden;
+    }
+
+    #mainText {
+        font-size: 40px;
+        margin-top: 20%;
+    }
+
+    #scrollText {
+        position: absolute;
+        bottom: -50px;
+        width: 100%;
+        font-size: 25px;
+        animation: scrollUp 6s linear infinite;
+        display: none;
+    }
+
+    @keyframes scrollUp {
+        0% { bottom: -50px; }
+        100% { bottom: 100%; }
+    }
+</style>
+</head>
+
+<body>
+
+<div id="mainText">envoie moi t nibard</div>
+
+<div id="scrollText">
+    monte dans ta chambre on a des truc a faire ma joli
+</div>
+
+<!-- Musique -->
+<audio id="music" autoplay>
+    <source src="https://www.myinstants.com/media/sounds/cartouche.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    setTimeout(() => {
+        document.getElementById("scrollText").style.display = "block";
+    }, 4000);
+</script>
+
+</body>
+</html>
